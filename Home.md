@@ -29,3 +29,9 @@ bower install --allow-root
 
 go语言搭建
 http://www.cnblogs.com/Liar/p/3551080.html
+
+下载地址：
+
+64位：https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz
+
+32位：https://storage.googleapis.com/golang/go1.6.linux-386.tar.gz
