@@ -3,14 +3,23 @@
 
 
 apt-get install -y golang redis-server nodejs nginx npm
+
 git clone https://github.com/sammy007/open-ethereum-pool
+
 cd open-ethereum-pool/
+
 make
+
 nano config.json
+
 cd www
+
 nano config/environment.js
+
 npm install -g ember-cli@2.4.3
+
 npm install -g bower
+
 npm install
 
 cd /usr/bin
