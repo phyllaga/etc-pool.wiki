@@ -27,10 +27,15 @@ ln -s nodejs node      (not sure if needed)
 cd -
 
 npm remove graceful-fs@3.0.8
+
 npm install -g graceful-fs
+
 npm install -g ember-cli-cookie (this may be not needed)
+
 npm install ember-cli-cookie
+
 bower install --allow-root
+
  ./build.sh
 
 
