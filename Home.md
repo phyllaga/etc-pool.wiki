@@ -1,4 +1,4 @@
-Welcome to the etc-pool wiki!
+
 
 
 
@@ -23,3 +23,9 @@ npm install -g ember-cli-cookie (this may be not needed)
 npm install ember-cli-cookie
 bower install --allow-root
  ./build.sh
+
+
+
+
+go语言搭建
+http://www.cnblogs.com/Liar/p/3551080.html
