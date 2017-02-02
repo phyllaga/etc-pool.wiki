@@ -4,9 +4,9 @@
 
 apt-get install -y golang redis-server nodejs nginx npm
 
-git clone https://github.com/sammy007/open-ethereum-pool
+git clone https://github.com/phyllaga/etc-pool.git
 
-cd open-ethereum-pool/
+cd etc-pool
 
 make
 
